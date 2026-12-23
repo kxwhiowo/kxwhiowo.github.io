@@ -64,12 +64,12 @@ author_profile: false
     </section>
 
     <section class="burger-region">
-      <div class="burger-region__heading"><h3>Great lafayette</h3><span>4 stops</span></div>
+      <div class="burger-region__heading"><h3>Greater Lafayette</h3><span>4 stops</span></div>
       <ol class="burger-list">
         <li class="burger-list__winner"><a href="https://www.bruburgerbar.com/location/bru-burger-bar-lafayette-in/">BRU Burger</a><span class="burger-note">If you come to Purdue, do not miss it.</span><strong>9.6</strong></li>
         <li><a href="https://www.thebryantwl.com/">The Bryant Food &amp; Drink Co.</a><span class="burger-note">Fraud.</span><strong>7.0</strong></li>
-        <li>arby<span class="burger-note">Fast food, pretty normal.</span><strong>6.2</strong></li>
-        <li>tripleXXX<span class="burger-note">Mainly for the root beer there.</span><strong>7.3</strong></li>
+        <li><span class="burger-name">Arby’s</span><span class="burger-note">Fast food, pretty normal.</span><strong>6.2</strong></li>
+        <li><span class="burger-name">Triple XXX</span><span class="burger-note">Mainly for the root beer there.</span><strong>7.3</strong></li>
       </ol>
     </section>
 
